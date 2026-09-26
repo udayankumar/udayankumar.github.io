@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">LLM evaluation flow</title>
+  <desc id="description">A flow from a representative test set through an LLM system and quality graders to error analysis and iteration.</desc>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <text x="74" y="88" fill="#172554" font-family="Arial, sans-serif" font-size="42" font-weight="700">LLM EVALUATION FLOW</text>
+  <text x="74" y="125" fill="#52657e" font-family="Arial, sans-serif" font-size="21">Measure the behavior that matters, then learn from the misses.</text>
+  <rect x="70" y="211" width="210" height="188" rx="12" fill="#e0f2fe" stroke="#38bdf8" stroke-width="3"/>
+  <path d="M119 263 h74 M119 293 h112 M119 323 h94" stroke="#0c4a6e" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="222" cy="263" r="9" fill="#f97316"/>
+  <circle cx="252" cy="293" r="9" fill="#16a34a"/>
+  <circle cx="230" cy="323" r="9" fill="#7c3aed"/>
+  <text x="102" y="357" fill="#0c4a6e" font-family="Arial, sans-serif" font-size="25" font-weight="700">TEST SET</text>
+  <text x="98" y="384" fill="#28556b" font-family="Arial, sans-serif" font-size="17">realistic inputs + truth</text>
+  <path d="M294 305 H364" stroke="#64748b" stroke-width="7" stroke-linecap="round"/>
+  <path d="M356 289 l25 16 -25 16" fill="#64748b"/>
+  <rect x="385" y="211" width="210" height="188" rx="12" fill="#ede9fe" stroke="#a78bfa" stroke-width="3"/>
+  <rect x="430" y="249" width="120" height="66" rx="8" fill="#5b21b6"/>
+  <path d="M450 282 H530 M490 259 V305" stroke="#ddd6fe" stroke-width="6" stroke-linecap="round"/>
+  <text x="429" y="357" fill="#4c1d95" font-family="Arial, sans-serif" font-size="25" font-weight="700">LLM SYSTEM</text>
+  <text x="423" y="384" fill="#5b3b91" font-family="Arial, sans-serif" font-size="17">prompt + model + tools</text>
+  <path d="M609 305 H679" stroke="#64748b" stroke-width="7" stroke-linecap="round"/>
+  <path d="M671 289 l25 16 -25 16" fill="#64748b"/>
+  <rect x="700" y="183" width="224" height="244" rx="12" fill="#ecfdf5" stroke="#34d399" stroke-width="3"/>
+  <text x="745" y="237" fill="#065f46" font-family="Arial, sans-serif" font-size="25" font-weight="700">GRADERS</text>
+  <circle cx="747" cy="277" r="10" fill="#2563eb"/>
+  <text x="770" y="284" fill="#22543d" font-family="Arial, sans-serif" font-size="19">Code checks</text>
+  <circle cx="747" cy="319" r="10" fill="#7c3aed"/>
+  <text x="770" y="326" fill="#22543d" font-family="Arial, sans-serif" font-size="19">LLM judge</text>
+  <circle cx="747" cy="361" r="10" fill="#f97316"/>
+  <text x="770" y="368" fill="#22543d" font-family="Arial, sans-serif" font-size="19">Human / SME</text>
+  <path d="M938 305 H981" stroke="#64748b" stroke-width="7" stroke-linecap="round"/>
+  <path d="M973 289 l25 16 -25 16" fill="#64748b"/>
+  <rect x="1000" y="211" width="148" height="188" rx="12" fill="#fff7ed" stroke="#fb923c" stroke-width="3"/>
+  <path d="M1040 321 l20 19 45 -54" fill="none" stroke="#c2410c" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1024" y="364" fill="#9a3412" font-family="Arial, sans-serif" font-size="22" font-weight="700">RESULTS</text>
+  <path d="M1074 429 C1062 531 755 545 648 479" fill="none" stroke="#f97316" stroke-width="7" stroke-linecap="round" stroke-dasharray="10 12"/>
+  <path d="M651 461 l-27 9 17 22" fill="#f97316"/>
+  <text x="730" y="548" fill="#c2410c" font-family="Arial, sans-serif" font-size="21" font-weight="700">ERROR ANALYSIS + ITERATE</text>
+</svg>
