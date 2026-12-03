@@ -1,39 +1,56 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
-  <title id="title">LLM evaluation flow</title>
-  <desc id="description">A flow from a representative test set through an LLM system and quality graders to error analysis and iteration.</desc>
-  <rect width="1200" height="630" fill="#f8fafc"/>
-  <text x="74" y="88" fill="#172554" font-family="Arial, sans-serif" font-size="42" font-weight="700">LLM EVALUATION FLOW</text>
-  <text x="74" y="125" fill="#52657e" font-family="Arial, sans-serif" font-size="21">Measure the behavior that matters, then learn from the misses.</text>
-  <rect x="70" y="211" width="210" height="188" rx="12" fill="#e0f2fe" stroke="#38bdf8" stroke-width="3"/>
-  <path d="M119 263 h74 M119 293 h112 M119 323 h94" stroke="#0c4a6e" stroke-width="12" stroke-linecap="round"/>
-  <circle cx="222" cy="263" r="9" fill="#f97316"/>
-  <circle cx="252" cy="293" r="9" fill="#16a34a"/>
-  <circle cx="230" cy="323" r="9" fill="#7c3aed"/>
-  <text x="102" y="357" fill="#0c4a6e" font-family="Arial, sans-serif" font-size="25" font-weight="700">TEST SET</text>
-  <text x="98" y="384" fill="#28556b" font-family="Arial, sans-serif" font-size="17">realistic inputs + truth</text>
-  <path d="M294 305 H364" stroke="#64748b" stroke-width="7" stroke-linecap="round"/>
-  <path d="M356 289 l25 16 -25 16" fill="#64748b"/>
-  <rect x="385" y="211" width="210" height="188" rx="12" fill="#ede9fe" stroke="#a78bfa" stroke-width="3"/>
-  <rect x="430" y="249" width="120" height="66" rx="8" fill="#5b21b6"/>
-  <path d="M450 282 H530 M490 259 V305" stroke="#ddd6fe" stroke-width="6" stroke-linecap="round"/>
-  <text x="429" y="357" fill="#4c1d95" font-family="Arial, sans-serif" font-size="25" font-weight="700">LLM SYSTEM</text>
-  <text x="423" y="384" fill="#5b3b91" font-family="Arial, sans-serif" font-size="17">prompt + model + tools</text>
-  <path d="M609 305 H679" stroke="#64748b" stroke-width="7" stroke-linecap="round"/>
-  <path d="M671 289 l25 16 -25 16" fill="#64748b"/>
-  <rect x="700" y="183" width="224" height="244" rx="12" fill="#ecfdf5" stroke="#34d399" stroke-width="3"/>
-  <text x="745" y="237" fill="#065f46" font-family="Arial, sans-serif" font-size="25" font-weight="700">GRADERS</text>
-  <circle cx="747" cy="277" r="10" fill="#2563eb"/>
-  <text x="770" y="284" fill="#22543d" font-family="Arial, sans-serif" font-size="19">Code checks</text>
-  <circle cx="747" cy="319" r="10" fill="#7c3aed"/>
-  <text x="770" y="326" fill="#22543d" font-family="Arial, sans-serif" font-size="19">LLM judge</text>
-  <circle cx="747" cy="361" r="10" fill="#f97316"/>
-  <text x="770" y="368" fill="#22543d" font-family="Arial, sans-serif" font-size="19">Human / SME</text>
-  <path d="M938 305 H981" stroke="#64748b" stroke-width="7" stroke-linecap="round"/>
-  <path d="M973 289 l25 16 -25 16" fill="#64748b"/>
-  <rect x="1000" y="211" width="148" height="188" rx="12" fill="#fff7ed" stroke="#fb923c" stroke-width="3"/>
-  <path d="M1040 321 l20 19 45 -54" fill="none" stroke="#c2410c" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="1024" y="364" fill="#9a3412" font-family="Arial, sans-serif" font-size="22" font-weight="700">RESULTS</text>
-  <path d="M1074 429 C1062 531 755 545 648 479" fill="none" stroke="#f97316" stroke-width="7" stroke-linecap="round" stroke-dasharray="10 12"/>
-  <path d="M651 461 l-27 9 17 22" fill="#f97316"/>
-  <text x="730" y="548" fill="#c2410c" font-family="Arial, sans-serif" font-size="21" font-weight="700">ERROR ANALYSIS + ITERATE</text>
+  <title id="title">Two flows for judging an AI response</title>
+  <desc id="description">An ungrounded judge can pass a plausible but incorrect answer. A grounded judge checks the same answer against policy evidence and catches unsupported claims.</desc>
+  <rect width="1200" height="630" fill="#fdfdfd"/>
+  <path d="M0 0 H1200 V12 H0 Z" fill="#2563eb"/>
+  <text x="70" y="82" fill="#111111" font-family="Inter, Helvetica, Arial, sans-serif" font-size="39" font-weight="700">ONE RESPONSE. TWO JUDGMENT FLOWS.</text>
+  <text x="70" y="119" fill="#666666" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20">Without evidence, a confident score can hide a factual miss.</text>
+
+  <rect x="70" y="187" width="235" height="264" rx="8" fill="#f3f4f6" stroke="#d1d5db" stroke-width="2"/>
+  <text x="96" y="224" fill="#555555" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1">SHARED INPUT</text>
+  <path d="M98 251 H277" stroke="#d1d5db" stroke-width="2"/>
+  <text x="96" y="291" fill="#222222" font-family="Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="700">Customer question</text>
+  <text x="96" y="320" fill="#555555" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17">Can I return this item?</text>
+  <text x="96" y="366" fill="#222222" font-family="Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="700">AI response</text>
+  <text x="96" y="395" fill="#555555" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17">"Full refund within 60 days."</text>
+  <text x="96" y="423" fill="#777777" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14">Same answer enters both</text>
+  <text x="96" y="443" fill="#777777" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14">flows</text>
+
+  <text x="342" y="190" fill="#b45309" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1">01 / NO POLICY</text>
+  <path d="M305 266 H378" stroke="#b45309" stroke-width="4" stroke-linecap="round"/>
+  <path d="M367 256 L380 266 L367 276" fill="none" stroke="#b45309" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="391" y="211" width="210" height="110" rx="8" fill="#fff7ed" stroke="#fdba74" stroke-width="2"/>
+  <text x="413" y="252" fill="#9a3412" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700">LLM JUDGE</text>
+  <text x="413" y="284" fill="#7c4a31" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17">Rubric, no evidence</text>
+  <path d="M601 266 H682" stroke="#b45309" stroke-width="4" stroke-linecap="round"/>
+  <path d="M671 256 L684 266 L671 276" fill="none" stroke="#b45309" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="695" y="211" width="203" height="110" rx="8" fill="#fff7ed" stroke="#fdba74" stroke-width="2"/>
+  <circle cx="725" cy="257" r="13" fill="#f97316"/>
+  <path d="M725 249 V258 M725 265 V266" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <text x="749" y="253" fill="#9a3412" font-family="Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">FALSE PASS</text>
+  <text x="718" y="287" fill="#7c4a31" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16">Policy says 30 days</text>
+
+  <text x="342" y="367" fill="#2563eb" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1">02 / WITH EVIDENCE</text>
+  <path d="M305 440 H341" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+  <path d="M330 430 L343 440 L330 450" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="353" y="393" width="202" height="94" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+  <text x="373" y="428" fill="#1e40af" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">POLICY FACTS</text>
+  <text x="373" y="458" fill="#3f5d85" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14">30 days; opened excluded</text>
+  <path d="M555 440 H585 Q599 440 599 426 V407 Q599 393 613 393 H628" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M618 383 L631 393 L618 403" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="641" y="373" width="220" height="114" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+  <text x="662" y="415" fill="#1e40af" font-family="Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">GROUNDED JUDGE</text>
+  <text x="662" y="449" fill="#3f5d85" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17">Checks each claim</text>
+  <text x="662" y="472" fill="#3f5d85" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17">against the evidence</text>
+  <path d="M861 430 H918" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+  <path d="M907 420 L920 430 L907 440" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="931" y="373" width="205" height="114" rx="8" fill="#ecfdf5" stroke="#86c8a0" stroke-width="2"/>
+  <circle cx="960" cy="416" r="13" fill="#21834a"/>
+  <path d="M953 416 L958 421 L967 411" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="984" y="412" fill="#17613a" font-family="Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">MISS CAUGHT</text>
+  <text x="954" y="449" fill="#416e54" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14">Unsupported claims flagged</text>
+
+  <path d="M70 530 H1136" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="70" y="570" fill="#555555" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17">A judge can score truth only when it has the facts to check.</text>
+  <text x="1136" y="570" text-anchor="end" fill="#2563eb" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">EVIDENCE -&gt; RELIABLE EVALS</text>
 </svg>
