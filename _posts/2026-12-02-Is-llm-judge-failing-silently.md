@@ -3,8 +3,6 @@ layout: post
 title: "When Your LLM Judge Fails Silently"
 comments: true
 tags: [LLM,  Eval, agents, results]
-hero_alt: Two LLM judging flows contrast an ungrounded judge that falsely passes an answer with a grounded judge that checks policy evidence
-hero_image: /assets/images/llm-evaluation-flow.svg
 ---
 
 ![Two LLM judging flows: an ungrounded judge can miss false claims, while a grounded judge checks them against policy evidence](/assets/images/llm-evaluation-flow.svg)
